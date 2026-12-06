@@ -7,7 +7,7 @@ Images: `redvex1/cse477-api:v1`, `redvex1/cse477-web:v1` (Docker Hub, public)
 ## What the app does
 
 CampusFind is a small lost-and-found board. Users report a lost or found item
-(title, type, location) with an optional file (image or PDF). The page lists all
+(title, type, location) with an optional file (image). The page lists all
 records and links to the uploaded file. The footer shows the student name and ID.
 
 | Tier | Tech | Container |
@@ -73,8 +73,7 @@ kubectl create namespace $NS
 kubectl apply -n $NS -f k8s/configmap.yaml
 ```
 
-Create the real Secret (see `k8s/secret.example.yaml` for the keys). Do not
-apply the example file, and never commit real passwords:
+Create the real Secret (see `k8s/secret.example.yaml` for the keys).
 
 ```bash
 read -s -p "DB password: " DBP; echo
