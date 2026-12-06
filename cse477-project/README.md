@@ -24,7 +24,7 @@ key of an uploaded file; the file itself is stored in the MinIO bucket `uploads`
 ## Code sources
 
 - The application code (`api/`, `web/`), Dockerfiles and Kubernetes manifests
-  were written with AI assistance (Claude, Anthropic) and then reviewed,
+  were written with AI assistance and then reviewed,
   tested and debugged by me. See the AI use declaration in the report.
 - Base images: `python:3.12-slim`, `nginx:1.27-alpine`, `postgres:16`,
   `pgsty/minio:RELEASE.2026-08-04T00-00-00Z`, `pgsty/mc`.
@@ -107,7 +107,7 @@ MinIO endpoint and bucket), Secret (DB and MinIO passwords), readiness and
 liveness probes on the API (`/api/health`), resource requests and limits on
 every container.
 
-## Tests (PDF section 1.5)
+## Tests 
 
 ```bash
 # persistence
