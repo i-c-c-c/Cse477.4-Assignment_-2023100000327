@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cse477-config
+data:
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_NAME: "campusdb"
+  DB_USER: "campususer"
+  MINIO_ENDPOINT: "http://minio:9000"
+  MINIO_BUCKET: "uploads"

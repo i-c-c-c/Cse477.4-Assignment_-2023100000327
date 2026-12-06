@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusFind - Lost &amp; Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CampusFind</h1>
+    <p>Lost &amp; Found board, Southeast University</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Report an item</h2>
+      <form id="item-form">
+        <input name="title" placeholder="Item (e.g. Blue water bottle)" required>
+        <select name="item_type" required>
+          <option value="lost">Lost</option>
+          <option value="found">Found</option>
+        </select>
+        <input name="location" placeholder="Location (e.g. Library)" required>
+        <input type="file" name="file" accept=".png,.jpg,.jpeg,.gif,.pdf">
+        <button type="submit">Add record</button>
+        <p id="msg"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Records</h2>
+      <table>
+        <thead><tr><th>ID</th><th>Item</th><th>Type</th><th>Location</th><th>File</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <!-- EDIT THESE TWO VALUES -->
+    Iftakhairul Islam Chowdhury &middot; Student ID: 2023100000327 &middot; CSE477 Cloud Computing
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
